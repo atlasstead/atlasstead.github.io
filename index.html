@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Atlasstead | Run your business. We'll hold the rest.</title>
-<meta name="description" content="Atlasstead is a business solutions partner in India: registration assistance, bookkeeping, GST support, payroll, hiring, websites, video and marketing. Launching soon.">
+<meta name="description" content="Atlasstead is a business solutions partner in India: registration assistance, bookkeeping, GST support, payroll, staffing, software, AI, websites, video and marketing. Launching soon.">
 <link rel="canonical" href="https://atlasstead.com/">
 <meta name="theme-color" content="#F2B84B">
 <meta property="og:type" content="website">
@@ -165,7 +165,7 @@ footer a{min-height:44px;display:inline-flex;align-items:center}
   <div class="wrap">
     <h1><span>Run your business.</span> <span>We'll hold the rest.</span></h1>
     <div class="row">
-      <p>Atlasstead is one team in India for all the work around your business, from registration and books to hiring, websites, video and marketing. We are launching soon.</p>
+      <p>Atlasstead is one team in India for all the work around your business, from registration and books to staffing, software, AI, websites, video and marketing. We are launching soon.</p>
       <div class="go"><a class="cta" href="mailto:hello@atlasstead.com">Write to us: hello@atlasstead.com</a><button type="button" class="copy-btn">Copy email</button></div>
     </div>
   </div>
@@ -181,13 +181,17 @@ footer a{min-height:44px;display:inline-flex;align-items:center}
       <li><button type="button" class="rm" aria-pressed="false"><canvas data-r="5" width="456" height="360" aria-hidden="true"></canvas><b>GST and compliance support</b><span>Due dates tracked and filings prepared with you, before they turn urgent.</span><i aria-hidden="true">Added</i></button></li>
       <li><button type="button" class="rm" aria-pressed="false"><canvas data-r="6" width="456" height="360" aria-hidden="true"></canvas><b>Payroll, PF and ESI</b><span>Salaries, payslips and contributions on a steady monthly rhythm.</span><i aria-hidden="true">Added</i></button></li>
       <li><button type="button" class="rm" aria-pressed="false"><canvas data-r="9" width="456" height="360" aria-hidden="true"></canvas><b>People and departments</b><span>Hiring, staff provided to you, or a whole department built in-house.</span><i aria-hidden="true">Added</i></button></li>
+      <li><button type="button" class="rm" aria-pressed="false"><canvas data-r="13" width="456" height="360" aria-hidden="true"></canvas><b>Manpower service</b><span>People for the work you need covered, for a few weeks or longer.</span><i aria-hidden="true">Added</i></button></li>
       <li><button type="button" class="rm" aria-pressed="false"><canvas data-r="10" width="456" height="360" aria-hidden="true"></canvas><b>IT and software</b><span>Email, devices and software that work without drama.</span><i aria-hidden="true">Added</i></button></li>
+      <li><button type="button" class="rm" aria-pressed="false"><canvas data-r="12" width="456" height="360" aria-hidden="true"></canvas><b>Software assistance</b><span>Help choosing, setting up and using your software.</span><i aria-hidden="true">Added</i></button></li>
       <li><button type="button" class="rm" aria-pressed="false"><canvas data-r="3" width="456" height="360" aria-hidden="true"></canvas><b>Websites and web apps</b><span>Built to be used, then looked after.</span><i aria-hidden="true">Added</i></button></li>
       <li><button type="button" class="rm" aria-pressed="false"><canvas data-r="7" width="456" height="360" aria-hidden="true"></canvas><b>Business automation</b><span>Repeat work turned into something that runs on its own.</span><i aria-hidden="true">Added</i></button></li>
+      <li><button type="button" class="rm" aria-pressed="false"><canvas data-r="11" width="456" height="360" aria-hidden="true"></canvas><b>AI integration</b><span>AI put to work inside the tools you already use.</span><i aria-hidden="true">Added</i></button></li>
       <li><button type="button" class="rm" aria-pressed="false"><canvas data-r="0" width="456" height="360" aria-hidden="true"></canvas><b>Design and branding</b><span>A logo and a look that hold together everywhere you appear.</span><i aria-hidden="true">Added</i></button></li>
       <li><button type="button" class="rm" aria-pressed="false"><canvas data-r="1" width="456" height="360" aria-hidden="true"></canvas><b>Video and media studio</b><span>Filming, video editing and content made for your business.</span><i aria-hidden="true">Added</i></button></li>
       <li><button type="button" class="rm" aria-pressed="false"><canvas data-r="2" width="456" height="360" aria-hidden="true"></canvas><b>Marketing and growth</b><span>Marketing the business, and working through what is holding it back.</span><i aria-hidden="true">Added</i></button></li>
-      <li><div class="rm you"><canvas data-r="11" width="456" height="360" aria-hidden="true"></canvas><b>Your business</b><span>The part only you can run.</span></div></li>
+      <li><button type="button" class="rm" aria-pressed="false"><canvas data-r="14" width="456" height="360" aria-hidden="true"></canvas><b>Collaboration</b><span>Have something to build together? Bring us the idea and we will work on it with you.</span><i aria-hidden="true">Added</i></button></li>
+      <li><div class="rm you"><canvas data-r="15" width="456" height="360" aria-hidden="true"></canvas><b>Your business</b><span>The part only you can run.</span></div></li>
     </ul>
   </div>
   <div class="street"><div class="wrap"><p id="picked" aria-live="polite">Nothing chosen yet. You can also just write and tell us the problem.</p><a class="cta" id="ask" href="mailto:hello@atlasstead.com">Write to us</a></div></div>
@@ -246,18 +250,18 @@ function person(c,{walk,rest=0,squat=0,up=0,point=0,arms,col=INK,skin=col,t=0}){
 /* ---------- the film: a pure function of time ---------- */
 const BODY=new Path2D('M5 15H23V16C25 38 35 49 50 49C65 49 75 38 77 16V15H95V16C94 38 86 49 77 57C73 61 73 66 75 72L82 94H62V83A12 12 0 0 0 38 83V94H18L25 72C27 66 27 61 23 57C14 49 6 38 5 16Z');
 const LETTERS=[...document.querySelectorAll('#word g')].map(g=>[...g.getAttribute('transform').match(/[\d.]+/g).map(Number),new Path2D(g.firstElementChild.getAttribute('d'))]);
-const LEN=29,STILL=22.9,FILMFONT='600 25px "Hanken Grotesk",sans-serif';
-const JOBS=['GST','Payroll','Bookkeeping','Hiring','Registration','Website','Video','Marketing'],JW=[150,158,190,146,182,154,140,170];
-const STRESS=[CL,'#E58A6B','#CF5C3D'],CALM=[IV,DT,IV,IV,DT,IV,DT,DT];
+const LEN=29,STILL=22.9,FILMFONT='600 23px "Hanken Grotesk",sans-serif';
+const JOBS=['GST','Payroll','Bookkeeping','Hiring','Registration','Software','Manpower','Website','AI integration','Video','Marketing','Collaboration'],N=JOBS.length,JW=[146,152,184,142,176,150,158,148,184,138,162,180];
+const STRESS=[CL,'#E58A6B','#CF5C3D'],CALM=[IV,IV,DT,DT];
 /* the world: ground, a level beam, and a helper exactly tall enough to reach it */
-const G=400,S=3.1,TH=16*S,REACH=78*S,TOP=G-REACH-TH,FS=1.18,SPAN=750,BH=44;
-const LAND=i=>4.6+i*.83,CRANE=i=>15.3+(7-i)*.34,HAUL=1.9;
+const G=400,S=3.1,TH=16*S,REACH=78*S,TOP=G-REACH-TH,FS=1.18,SPAN=750,BH=36;
+const LAND=i=>4.6+i*.53,CRANE=i=>15.3+(N-1-i)*.26,HAUL=1.5;
 const V0=8.5*STRIDE*FS/7.5,walked=t=>t<4?V0*t:t<11?V0*(4+(t-4)-(t-4)**2/14):V0*7.5;
 /* how far the middle of the beam hangs: each landing adds weight, and the helper can only push up what they touch */
 function crouch(t){return L(.6,1,io(P(t,13.8,15.1)))}
-function sagAt(t){let w=0;for(let i=0;i<8;i++)w+=settle(P(t,LAND(i),LAND(i)+.9));return Math.max(0,Math.min(w/8*60,t>13.8?REACH*(1-crouch(t)):99))}
+function sagAt(t){let w=0;for(let i=0;i<N;i++)w+=settle(P(t,LAND(i),LAND(i)+.9));return Math.max(0,Math.min(w/N*60,t>13.8?REACH*(1-crouch(t)):99))}
 function film(c,t,W,H){
-  const wide=W/H>1.3,U=wide?H/900:Math.min(W/840,H/900),ox=wide?W*.62:W/2,oy=wide?H/2:H-400*U-Math.max(56*U,H*.13);
+  const wide=W/H>1.3,U=wide?H/1000:Math.min(W/840,H/900),ox=wide?W*.62:W/2,oy=wide?H*.55:H-400*U-Math.max(56*U,H*.13);
   c.setTransform(1,0,0,1,0,0);c.translate(ox,oy);c.scale(U,U);
   const l=-ox/U,r=(W-ox)/U,T=-oy/U,b=(H-oy)/U,mid=(l+r)/2;
   const dusk=P(t,5.2,10.6),night=io(P(t,7.4,10.6)),dawn=io(P(t,17,19.2)),gone=io(P(t,23.9,24.9)),end=io(P(t,24.3,25.9));
@@ -285,7 +289,7 @@ function film(c,t,W,H){
     c.fillStyle=col===IV?DT:AM;for(let q=0;q<Math.floor((h-60)/44);q++)for(let n=0;n<3;n++){c.globalAlpha=(q*3+n+i)%4?.9:.3;c.fillRect(-w/2+16+n*(w-48)/2,-h+20+q*44,16,22)}c.globalAlpha=1;
     c.fillRect(-13,-40,26,40);if(i%3===0)for(let n=0;n<6;n++){c.fillStyle=n%2?IV:AM;c.beginPath();c.roundRect(-w/2-8+n*(w+16)/6,-66,(w+16)/6,24,[0,0,9,9]);c.fill()}c.restore()});
   /* founder */
-  const fc=mix(mix(INK,IV,P(t,8.4,8.8)),INK,P(t,17.9,18.25)),on=JOBS.reduce((n,_,i)=>n+settle(P(t,LAND(i),LAND(i)+.5))-io(P(t,CRANE(i),CRANE(i)+.4)),0)/8;
+  const fc=mix(mix(INK,IV,P(t,8.4,8.8)),INK,P(t,17.9,18.25)),on=JOBS.reduce((n,_,i)=>n+settle(P(t,LAND(i),LAND(i)+.5))-io(P(t,CRANE(i),CRANE(i)+.4)),0)/N;
   const sq=cl(on),strain=t>10.6&&t<14.2?Math.sin(t*34)*1.4:0,left=t>19.4&&t<21;
   const up=Math.max(io(P(t,3.5,4.1))*(1-io(P(t,18.1,18.7))),io(P(t,22.5,23))),point=io(P(t,19.4,19.8))*(1-io(P(t,22,22.5)));
   c.save();c.translate(strain,feet);c.scale(FS*(left?-1:1),FS);person(c,{walk:dist/(STRIDE*FS),rest:io(P(t,18.7,19.3)),squat:sq,up,point:point*(1-Math.max(0,1-Math.abs(t-21)*6)),col:fc});c.restore();
@@ -293,14 +297,14 @@ function film(c,t,W,H){
   const palms=feet-(164.5-26*sq)*FS;
   c.font=FILMFONT;c.textAlign='center';c.textBaseline='middle';
   JOBS.forEach((j,i)=>{const f=P(t,LAND(i)-.62,LAND(i));if(!f)return;
-    const k=P(t,CRANE(i),CRANE(i)+HAUL),n=7-i,side=n%2?-1:1,row=n>>1;
+    const k=P(t,CRANE(i),CRANE(i)+HAUL),n=N-1-i,side=n%2?-1:1,row=n>>1;
     const sx=Math.sin(i*2.4)*12+strain,sy=L(T-60,palms-BH/2-i*BH,f*f);
-    const tx=side*262+Math.sin(i*5)*8,x=L(sx,tx,io(P(k,.12,.62))),y=L(sy-36*io(P(k,0,.22)),G-BH/2-row*BH,io(P(k,.42,1)));
+    const tx=side*262+Math.sin(i*5)*8,x=L(sx,tx,io(P(k,.12,.62))),y=L(sy-20*io(P(k,0,.22)),G-BH/2-row*BH,io(P(k,.42,1)));
     const calm=io(P(k,.3,.9)),tip=(f<1?(1-f)*(i%2?.4:-.4):Math.sin(i*5)*.03)*(1-P(k,0,.2));
     const hook=k<1?P(t,CRANE(i)-.4,CRANE(i)):1-P(t,CRANE(i)+HAUL,CRANE(i)+HAUL+.5);
     if(hook>0){const fade=c.createLinearGradient(0,wide?T-1:T+b*.55,0,wide?T:T+b*.9);fade.addColorStop(0,fc+'00');fade.addColorStop(1,fc);c.strokeStyle=fade;c.globalAlpha=.75;line(c,3,x,T,x,L(T,y-BH/2,hook));c.globalAlpha=1}
-    if(!wide)c.globalAlpha=P((y-T)/(b-T),.25,.32); /* on phones the caption sits above */
-    at(c,x,y,1,tip,()=>{c.fillStyle=mix(STRESS[i%3],CALM[i],calm);rr(c,-JW[i]/2,-BH/2+1,JW[i],BH-1.5,2);c.fillStyle=calm>.5&&CALM[i]===DT?IV:INK;c.fillText(j,0,1)});c.globalAlpha=1});
+    if(!wide)c.globalAlpha=P((y-T)/(b-T),.23,.29); /* on phones the caption sits above */
+    at(c,x,y,1,tip,()=>{c.fillStyle=mix(STRESS[i%3],CALM[i%4],calm);rr(c,-JW[i]/2,-BH/2+1,JW[i],BH-1.5,2);c.fillStyle=calm>.5&&CALM[i%4]===DT?IV:INK;c.fillText(j,0,1)});c.globalAlpha=1});
   /* the world dissolves; what we hold and who holds it stay, and are the logo */
   if(gone){c.globalAlpha=gone;c.fillStyle=INK;c.fillRect(l,T,r-l,b-T);c.globalAlpha=1}
   const k=(wide?640:700)/725,s=L(S,2.52*k,end),ty=L(TOP,(T+b)/2-(wide?262:250),end),half=L(Math.max(-l,r)+60,50*s,end),bx=L(0,mid,end),th=16*s;
@@ -329,7 +333,11 @@ const ROOMS=[
  /* Business automation */ (c,t)=>{c.fillStyle=INK;c.fillRect(8,116,174,8);for(let i=0;i<7;i++){c.fillStyle=INK;disc(c,20+i*25,128,6)}for(let i=0;i<4;i++){const x=(t*26+i*48)%192-10;c.fillStyle=[AM,TE,AP,IV][i];c.fillRect(L(4,164,cl(x/180)),94,24,22)}const a=Math.sin(t*2.2)*.35;c.strokeStyle=DT;at(c,96,20,1,a,()=>{line(c,9,0,0,0,44);c.fillStyle=AP;c.fillRect(-14,42,28,8);c.fillRect(-14,50,6,12);c.fillRect(8,50,6,12)});c.fillStyle=DT;c.fillRect(80,8,32,14)},
  /* Company registration assistance */ (c,t)=>{desk(c,58,104);c.fillStyle=IV;c.fillRect(84,91,46,5);const k=Math.abs(Math.sin(t*1.8));c.fillStyle=AP;c.fillRect(98,72-k*16,18,14);c.fillStyle=INK;c.fillRect(103,56-k*16,8,17);guy(c,38,t,{col:TE});c.fillStyle=AM;rr(c,112,18,58,24,2);c.fillStyle=INK;c.fillRect(120,28,42,4)},
  /* People and departments */ (c,t)=>{[[34,AP],[74,INK],[114,TE],[154,DT]].forEach(([x,k],i)=>at(c,x,150-Math.max(0,Math.sin(t*2.4-i*.8))*7,.62,0,()=>person(c,{col:k,skin:['#7A4A33','#A86B49','#5C3524','#8B5A3E'][i]})));c.fillStyle=IV;rr(c,52,16,86,22,2);c.fillStyle=INK;c.fillRect(62,25,66,4)},
- /* IT and software */ (c,t)=>{for(let r=0;r<2;r++){c.fillStyle=INK;rr(c,112+r*36,28,30,122,2);for(let i=0;i<8;i++){c.fillStyle=Math.sin(t*4+i*2+r*3)>0?TE:AM;c.fillRect(118+r*36,38+i*13,18,4)}}guy(c,66,t,{col:AP})}];
+ /* IT and software */ (c,t)=>{for(let r=0;r<2;r++){c.fillStyle=INK;rr(c,112+r*36,28,30,122,2);for(let i=0;i<8;i++){c.fillStyle=Math.sin(t*4+i*2+r*3)>0?TE:AM;c.fillRect(118+r*36,38+i*13,18,4)}}guy(c,66,t,{col:AP})},
+ /* AI integration */ (c,t)=>{desk(c,60,118);screen(c,72,34,100,56,DT);const q=[[88,50],[88,74],[114,46],[114,62],[114,78],[142,54],[142,72],[160,62]],n=Math.floor(t*2.5)%4;c.strokeStyle=TE;[[0,2],[0,3],[1,3],[1,4],[2,5],[3,5],[3,6],[4,6],[5,7],[6,7]].forEach(([a,b])=>line(c,1.6,...q[a],...q[b]));q.forEach(([x,y],i)=>{const g=i<2?0:i<5?1:i<7?2:3;c.fillStyle=g===n?AM:IV;disc(c,x,y,g===n?5.5:4)});guy(c,40,t,{col:AP})},
+ /* Software assistance */ (c,t)=>{desk(c,72,72);screen(c,82,50,54,38,TE);c.fillStyle=IV;c.fillRect(90,58,38,5);c.fillStyle=DT;c.fillRect(90,68,38,8);c.fillStyle=AM;c.fillRect(90,68,38*((t*.35)%1),8);guy(c,48,t,{col:INK});at(c,164,150,.62,0,()=>{c.scale(-1,1);person(c,{col:AP,skin:'#7A4A33',point:.75+.25*Math.sin(t*2)})})},
+ /* Manpower service */ (c,t)=>{c.fillStyle=DT;c.fillRect(140,34,38,116);c.fillStyle=AM;c.fillRect(146,42,26,108);const s=.62,go=26;[[AP,0],[INK,1],[TE,2]].forEach(([k,i])=>{const x=(t*go+i*58+18)%174-10;c.save();c.beginPath();c.rect(0,0,159,150);c.clip();at(c,x,150,s,0,()=>{person(c,{col:k,skin:['#7A4A33','#A86B49','#5C3524'][i],walk:x/(STRIDE*s)});c.fillStyle=IV;c.beginPath();c.arc(0,-141,21,Math.PI,0);c.fill();c.fillRect(-21,-142,50,5)});c.restore()})},
+ /* Collaboration */ (c,t)=>{const q0=(Math.sin(t*1.6)*.5+.5)*.35,y=150-(164-26*q0)*.62;for(const[x,k,q]of[[52,DT,'#A86B49'],[138,AP,'#7A4A33']])at(c,x,150,.62,0,()=>person(c,{col:k,skin:q,up:1,squat:q0}));c.fillStyle=INK;c.fillRect(16,y-11,158,11);[[34,TE],[72,IV],[110,TE]].forEach(([x,k])=>{c.fillStyle=k;c.fillRect(x,y-33,34,22)})}];
 /* the ground floor: the founder's own shopfront takes the last bay */
 function shop(c,t,open){c.fillStyle=mix('#1b2740',AM,open);c.fillRect(16,58,158,92);c.fillStyle=open>.5?IV:'#2c3a58';c.fillRect(74,72,42,78);c.fillStyle=mix('#2c3a58',DT,open);c.fillRect(26,72,40,46);c.fillRect(124,72,40,46);for(let z=0;z<8;z++){c.fillStyle=z%2?IV:DT;c.globalAlpha=.35+.65*open;c.beginPath();c.roundRect(8+z*21.75,36,21.75,28,[0,0,10,10]);c.fill()}c.globalAlpha=1}
 function room(c,i,lit,t){c.fillStyle='#1B2A47';c.fillRect(0,0,RW,RH);if(lit<=0)return;c.save();c.beginPath();c.rect(0,0,RW,RH);c.clip();c.globalAlpha=lit;
@@ -351,7 +359,7 @@ const watch=new IntersectionObserver(es=>es.forEach(x=>{rooms.find(r=>r.e===x.ta
 rooms.forEach(r=>{watch.observe(r.e);const b=r.e.parentNode;b.onpointerenter=()=>{r.hot=true};b.onpointerleave=()=>{r.hot=false}});
 function drawRoom(r,now){if(!r.on&&r.k===0&&r.done)return;if(still&&r.k===1)return;
   r.k=still?+r.on:Math.max(0,Math.min(1,r.k+(r.on?.06:-.06)));r.done=true;r.c.setTransform(2.4,0,0,2.4,0,0);const t=still?1:now/1300;
-  if(r.i===11){r.c.fillStyle='#EFD9AC';r.c.fillRect(0,0,RW,RH);shop(r.c,t,1);at(r.c,95,150,.6,0,()=>person(r.c,{up:r.hot?1:0}))}else room(r.c,r.i,r.k,t)}
+  if(r.i===15){r.c.fillStyle='#EFD9AC';r.c.fillRect(0,0,RW,RH);shop(r.c,t,1);at(r.c,95,150,.6,0,()=>person(r.c,{up:r.hot?1:0}))}else room(r.c,r.i,r.k,t)}
 function frame(now){const dt=Math.min((now-prev)/1000,.05);prev=now;
   if(visible){if(play){time=Math.min(LEN,time+dt);dirty=true;if(time>=LEN)setPlay(false)}
     const d=Math.min(devicePixelRatio||1,2),w=Math.round(cv.clientWidth*d),h=Math.round(cv.clientHeight*d);
